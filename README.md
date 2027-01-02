@@ -4,6 +4,18 @@
 
 Open a private Chrome window on a BB machine, sign in yourself and close it. A later background task can reuse the same profile on that machine. Other named profiles and temporary sessions stay separate.
 
+[![Plugin checks](https://github.com/DARYIEN/bb-plugin-active-browser/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/DARYIEN/bb-plugin-active-browser/actions/workflows/check.yml)
+
+## Install from [BB Marketplace](https://getbb.app/marketplace/active-browser)
+
+Use BB 0.52 or later on a trusted, single-owner Linux host with sandboxed Chrome or Chromium. Manual sign-in requires a private desktop on that host.
+
+```sh
+bb plugin install active-browser
+```
+
+Check the author and source before confirming. Open **Settings > Active Browser** to [sign in and reuse a profile](#sign-in-and-reuse-a-profile). A site can still ask you to sign in again.
+
 [Watch the 48-second walkthrough](docs/demo.mp4) · [Test report](docs/TESTING.md) · [Workflow example](docs/WORKFLOWS.md) · [Roadmap](docs/ROADMAP.md)
 
 ![BB settings with example machine and profile names](screenshots/machines.png)
